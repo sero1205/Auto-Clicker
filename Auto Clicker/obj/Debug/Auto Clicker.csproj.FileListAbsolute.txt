@@ -1,7 +1,0 @@
-C:\Users\recep\OneDrive\Ortak\Masaüstü\mod kurma\Auto Clicker\bin\Debug\Auto Clicker.exe.config
-C:\Users\recep\OneDrive\Ortak\Masaüstü\mod kurma\Auto Clicker\bin\Debug\Auto Clicker.exe
-C:\Users\recep\OneDrive\Ortak\Masaüstü\mod kurma\Auto Clicker\bin\Debug\Auto Clicker.pdb
-C:\Users\recep\OneDrive\Ortak\Masaüstü\mod kurma\Auto Clicker\obj\Debug\Auto Clicker.csproj.AssemblyReference.cache
-C:\Users\recep\OneDrive\Ortak\Masaüstü\mod kurma\Auto Clicker\obj\Debug\Auto Clicker.csproj.CoreCompileInputs.cache
-C:\Users\recep\OneDrive\Ortak\Masaüstü\mod kurma\Auto Clicker\obj\Debug\Auto Clicker.exe
-C:\Users\recep\OneDrive\Ortak\Masaüstü\mod kurma\Auto Clicker\obj\Debug\Auto Clicker.pdb
