@@ -1,0 +1,4 @@
+English
+to install this program, double-click on Bin, Debug files there will be Auto Clicker, click on it once and say show more options, then point to send, select the desktop shortcut, click and double-click your Auto Clicker and enter how fast it will press, press enter, and when you press Numpad 7, it turns on and off even while in the game
+Türkçe
+bu programı kurmak için Bin,Debug dosyalarına çift tıklayın orada Auto Clicker olacak ona bir kez tıklayın ve daha fazla seçenek göster diyin sonra gönder e gelin masa üstü kısayol u seçin tıklayın ve Auto Clicker inize çift tık yapıp ne kadar hızla basacağını giriniz  enter e basınız ve Numpad 7 ye bastığınızda oyundayken bile açılıp kapanır
